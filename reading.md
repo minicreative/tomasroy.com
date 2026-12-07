@@ -3,6 +3,9 @@ title: Reading
 permalink: "/reading/"
 layout: list
 books:
+- title: The Left Hand of Darkness
+  author: Ursula K. LeGuin
+  month: November 2026
 - title: The Thief's Journal
   author: Jean Genet
   month: September 2026
