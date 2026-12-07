@@ -1,6 +1,9 @@
 ---
 ---
 
+// Imports =====================================================================
+@use "fonts";
+
 // SASS mixins =================================================================
 @mixin border-radius($radius) {-moz-border-radius: $radius; -webkit-border-radius: $radius; border-radius: $radius; background-clip: padding-box;}
 
@@ -155,7 +158,7 @@ footer {
 
 .screens {
 	@include spacer; margin-left:-150px; margin-right:-80px; overflow-x:scroll; white-space:nowrap; text-align:center; 
-	@include breakpoint(xs) {margin:0px -$pad_;}
+	@include breakpoint(xs) {margin:0px (-$pad_);}
 	.screen-item {
 		display:inline-block; vertical-align:top;
 		margin-right:$pad; width:480px; padding:0px 0px 30px;
@@ -216,6 +219,3 @@ body.home {
 	.content.row {margin-top:10px;}
 	.content p:first-of-type {margin-top:0px;}
 }
-
-// Imports =====================================================================
-@import "fonts";

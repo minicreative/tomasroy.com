@@ -6,6 +6,7 @@ jobs:
     with:
       docker_name: ${{ vars.docker_name }}
       kube_deployment: ${{ vars.kube_deployment }}
+      ruby_version: ${{ vars.ruby_version }}
     secrets:
       docker_username: ${{ secrets.docker_username }}
       docker_password: ${{ secrets.docker_password }}
