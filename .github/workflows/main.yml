@@ -2,7 +2,7 @@ on: [push]
 jobs:
   build-publish:
     name: Build & Publish
-    uses: minicreative/build-publish-jekyll/.github/workflows/build-publish.yml@main
+    uses: minicreative/build-publish-jekyll/.github/workflows/build-publish.yml@v1
     with:
       docker_name: ${{ vars.docker_name }}
       kube_deployment: ${{ vars.kube_deployment }}
